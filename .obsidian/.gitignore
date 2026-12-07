@@ -3,6 +3,11 @@
 !.editorconfig
 !.gitignore
 
+#include-plugins
+!/plugins/
+!/plugins/*/
+!/plugins/*/*.*
+
 !/app.json
 !/appearance.json
 !community-plugins.json
