@@ -5,4 +5,4 @@ def clone [directory: path] {
   rm -r ($directory | path join .git)
 }
 
-clone .
+clone obsidian
